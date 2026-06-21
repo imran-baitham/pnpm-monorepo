@@ -1,0 +1,9 @@
+import { formatCurrency } from "@pnpm-monorepo/utils";
+
+export default function Home() {
+  return (
+    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+      <p className="text-lg">{formatCurrency(1234.56)}</p>
+    </div>
+  );
+}
